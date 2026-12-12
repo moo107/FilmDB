@@ -22,7 +22,7 @@ PHP 8 (OOP, PDO), MySQL, HTML/CSS
 
 ## Project structure
 ```
-filmdb-php-oop/
+filmdb/
 ├── index.php          # routing, form handling and views
 ├── config.php         # database settings
 ├── classes/
